@@ -61,6 +61,14 @@ def apply(cfg, conn=None):
                 changed.append("Dynamis currency: " + ("can go on" if on else "kept off") + " the auction house")
         except ImportError:
             pass
+        try:                # RULES > Comforts "Mazurka wherever retail allows it" (mazurka_rule.py): zone files, no database
+            import mazurka_rule
+            n = len(mazurka_rule.apply(HERE))
+            if n:
+                changed.append("Mazurka: %s in %d zone files" % ("allowed" if mazurka_rule.wanted(HERE) else "removed again", n))
+            changed.extend(mazurka_rule.LOG)        # files it left alone because they changed since its edit
+        except ImportError:
+            pass
         cur = conn.cursor()
         cur.close()
     finally:

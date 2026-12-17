@@ -159,6 +159,9 @@ def variable_of(tab, entry):
         return squad_gear_var(tab)
     if entry["kind"] in (st.RATE, st.PERCENT, st.NUMBER, st.FLAG):
         return tab.vars[entry["key"]]
+    if entry["attr"] == "mazurka_retail" and not hasattr(tab, "mazurka_retail"):
+        import mazurka_rule                 # the launcher program has its own launcher_gui: the switch keeps itself
+        tab.mazurka_retail = mazurka_rule.variable(tab)
     return getattr(tab, entry["attr"])
 
 

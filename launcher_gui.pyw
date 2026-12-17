@@ -1957,6 +1957,8 @@ class RatesTab(tk.Frame):
         self.pankration = tk.BooleanVar(value=bool(rates.get("pankration", True)))   # (2026-12-12) RULES > Expansions (launcher_pages shows it); it was missing, so the newer pages fell back to the classic ones
         self.defense_skillups_always = tk.BooleanVar(value=rates.get("defense_skillups_always", False))
         self.gear_scaling_sync = tk.BooleanVar(value=rates.get("gear_scaling_sync", False))   # (2026-12-07, UnNamedKiller) RULES > Comforts (launcher_pages shows it)
+        import mazurka_rule   # RULES > Comforts "Mazurka wherever retail allows it": the switch keeps itself in mazurka_rule.json, the Rates tab saves it too
+        self.mazurka_retail = mazurka_rule.variable(self)
         tk.Checkbutton(inner, text="Short quest waits: Chocobo's Wounds 1 minute between feedings (era: a game day each), "
                        "Forge Your Destiny 1 hour at the forge (era: three game days), Aht Urhgan missions about 1 minute "
                        "between missions. Off = the era waits.",
@@ -2218,6 +2220,7 @@ class RatesTab(tk.Frame):
         rates["short_quest_waits"] = bool(self.short_quest_waits.get())
         rates["gear_scaling_sync"] = bool(self.gear_scaling_sync.get())
         rates["defense_skillups_always"] = bool(self.defense_skillups_always.get())
+        rates["mazurka_retail"] = bool(self.mazurka_retail.get())
         rates["dyna_currency_ah"] = bool(self.dyna_currency_ah.get())
         rates["weddings"] = bool(self.weddings.get())
         rates["pankration"] = bool(self.pankration.get())   # (2026-12-12) set on the Rules page

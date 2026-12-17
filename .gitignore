@@ -109,6 +109,7 @@
 # (2026-11-21) used by the launcher but never shipped before: item stacks (Egon's report), character transfer, patch notes page
 !/stack_mode.py
 !/dyna_ah.py
+!/mazurka_rule.py
 !/all_jobs_crossbow.py
 !/fishers_torque.py
 !/char_import.py

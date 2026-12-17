@@ -1386,7 +1386,7 @@ RULES = [
         ("Skill-ups", ["map.SKILLUP_CHANCE_MULTIPLIER", "defense_skillups_always", "map.BLUE_LEARN_MULTIPLIER"]),
         ("Crafting", ["map.CRAFT_CHANCE_MULTIPLIER", "map.CRAFT_HQ_CHANCE_MULTIPLIER", "all_crafts", "main.GUILD_ALL_CONTRACTS"])]),
     ("Travel", "Getting around: warps, speed, mounts, Sneak and Invisible.", [
-        ("Getting around", ["fast_travel", "main.JEUNO_OP_WARP", "map.BASE_SPEED", "main.SNEAK_INVIS_DURATION_MULTIPLIER"]),
+        ("Getting around", ["fast_travel", "main.JEUNO_OP_WARP", "map.BASE_SPEED", "main.SNEAK_INVIS_DURATION_MULTIPLIER", "mazurka_retail"]),
         ("Mounts", ["main.MOUNTS", "map.MOUNT_SPEED", "main.ZONE_AUTO_DISMOUNT"])]),
     ("Content & quests", "Expansions, quests, Dynamis, Field Support and your nation.", [
         ("Expansions", ["main.ENABLE_COP", "main.ENABLE_TOAU", "pankration"]),

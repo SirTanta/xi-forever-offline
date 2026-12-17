@@ -348,6 +348,9 @@ S("map.MERIT_CAPS_EXPANDED", "rules", "Comforts", FLAG, "Expanded merit caps",
 S("gear_scaling_sync", "rules", "Comforts", SWITCH, "Gear scaling under level sync",
   tip="Gear above your synced or capped level stays on, with its stats scaled down to that level (the later game's "
       "way). Off = the era, as Phoenix: that gear comes off when you sync or enter a capped area. (UnNamedKiller)")
+S("mazurka_retail", "rules", "Comforts", SWITCH, "Mazurka wherever retail allows it",
+  tip="On = Raptor and Chocobo Mazurka work everywhere they do on retail, dungeons and towers included. "
+      "Off = the era module's shorter list of zones, and the launcher leaves the zone files alone (the default). Takes effect at your next PLAY.")
 S("dyna_currency_ah", "rules", "Comforts", SWITCH, "Dynamis currency on the auction house",
   tip="Bronzepieces, Whiteshells, Byne Bills and the 100 and 10,000 pieces can be put up on the auction house, "
       "and bought there, as on HorizonXI. The launcher changes one mark in the game's item file when you press PLAY "
