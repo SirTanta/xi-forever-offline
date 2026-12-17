@@ -35,7 +35,6 @@ def write_script():
     lines.append('/load XIUIplus')
 """,
         "launcher_linux.py": b"WINE_PLUGINS = ('winefix',)",
-        "launcher_revamped.py": b"TABLE = {'squads': {'addon': 'SquadsRevamped'}}",
         "thirdparty.json": json.dumps({"items": items}).encode(),
         "thirdparty-bundled/plugin/plugins/P.dll": b"dummy",
         "addons-src/example/example.lua": b"-- ashita.memory\n--[[\nffi.load('user32')\n]]\nrequire('imgui')\n",
@@ -63,7 +62,6 @@ class TestAudit(unittest.TestCase):
         self.assertIn("Memory", rows["helper/autologin"]["signals"])
         self.assertIn("stock/winefix", rows)
         self.assertIn("stock/addons", rows)
-        self.assertIn("external/squadsrevamped", rows)
         self.assertIn("patch/sample-patch", rows)
         self.assertNotIn("stock/xiuiplus", rows)
         self.assertNotIn("catalog/server", rows)

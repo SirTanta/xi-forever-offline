@@ -18,7 +18,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[2]
-INPUTS = ("launcher_setup.py", "launcher_linux.py", "launcher_revamped.py",
+INPUTS = ("launcher_setup.py", "launcher_linux.py",
           "thirdparty.json", "addons-src/", "crystalboy/", "crystalboy-lua/",
           "tetramaster/", "thirdparty-bundled/")
 SIGNALS = {
@@ -206,9 +206,6 @@ def inventory(files):
         if bundled and not any(p.startswith(bundled + "/") and p.endswith("/" + Path(check).name) for p in files):
             issues.append(f"{item['id']} is missing {Path(check).name}")
         add("catalog", item["id"], kind, "Required" if item.get("required") else "Optional", bundled, item)
-    for component in literal(ast.parse(files["launcher_revamped.py"]), "TABLE").values():
-        if component["addon"] not in sources:
-            add("external", component["addon"], "Lua", "Separate install")
     return {"format": 1, "runtime_tested": False, "ashita": ashita["source"],
             "components": dict(sorted(components.items())), "issues": sorted(issues)}
 

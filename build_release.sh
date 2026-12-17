@@ -34,7 +34,7 @@ while IFS= read -r module; do std+=("$module"); done < build/stdlib.txt
 hidden=("${std[@]}" "${extra[@]}" bcrypt certifi mariadb PIL.Image PIL.ImageTk PIL._tkinter_finder
         PIL.ImageDraw PIL.ImageFont PIL.ImageFilter PIL.ImageChops PIL.ImageStat   # forever_beta_shirt.py
         launcher_core launcher_squad launcher_rules launcher_icons launcher_personality
-        launcher_thirdparty launcher_revamped launcher_setup launcher_game launcher_gamefiles launcher_client launcher_update launcher_linux
+        launcher_thirdparty launcher_setup launcher_game launcher_gamefiles launcher_client launcher_update launcher_linux
         launcher_passport launcher_coop launcher_coop_gui launcher_contrib
         launcher_pages launcher_widgets launcher_settings launcher_gamepad launcher_theme launcher_hood launcher_dlss5 launcher_dlss5_linux launcher_mods launcher_crystalboy_sync server_spells launcher_hd launcher_hd_gui launcher_stinkshell launcher_hardcore launcher_hardcore_gui launcher_armory launcher_armory_gui launcher_ventures launcher_vanasync launcher_charcards launcher_charcards_gui launcher_gm_graphics launcher_puppet launcher_puppet_gui launcher_recruit_merits launcher_recruit_merits_gui launcher_app_gear launcher_trove)
 if [ "$(uname -s)" = Darwin ]; then
